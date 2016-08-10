@@ -1,4 +1,4 @@
-|  | ReadabilityKit | python-goose | newspaper |
+|  | ReadabilityKit | [python-goose](https://github.com/grangier/python-goose) | [snacktory](https://github.com/karussell/snacktory) |
 |---|---|---|---|
 | [twit](https://twitter.com/armadsen/status/680877848043728896) | ☑️ | ❌ | |
 | [github](https://github.com/exyte/ReadabilityKit) | ✅ | ✅ | |
