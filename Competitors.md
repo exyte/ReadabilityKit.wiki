@@ -1,5 +1,5 @@
-|  | [ReadabilityKit](https://github.com/exyte/ReadabilityKit) | [python-goose](https://github.com/grangier/python-goose) | [snacktory](https://github.com/karussell/snacktory) | [newspaper](https://github.com/codelucas/newspaper) 
-|---|---|---|---|---|
+|  | [ReadabilityKit](https://github.com/exyte/ReadabilityKit) | [python-goose](https://github.com/grangier/python-goose) | [snacktory](https://github.com/karussell/snacktory) | [newspaper](https://github.com/codelucas/newspaper) | [SwiftLinkPreview](https://github.com/LeonardoCardoso/SwiftLinkPreview)
+|---|---|---|---|---|---|
 | [github](https://github.com/exyte/ReadabilityKit) | ✅ | ✅ | ✅ | ✅ | |
 | [washingtonpost](https://www.washingtonpost.com/business/on-it/mantech-expands-cybersecurity-work/2015/06/16/85934832-143a-11e5-9518-f9e0a8959f32_story.html) | ✅ | ✅ | ✅ | ✅ |
 | [youtube](https://www.youtube.com/watch?v=ky3OcJR-5N4) | ✅ | ☑️ | ✅ | ☑️ |
