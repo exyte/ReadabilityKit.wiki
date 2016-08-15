@@ -15,6 +15,7 @@
 | [dribbble](https://dribbble.com/shots/2889452-Almanac-Beer-Co-Craft-Pilsner) | ✅ | ☑️ | ✅ | ✅ |
 | [lenta](https://lenta.ru/articles/2016/08/01/fskntrue/) | ✅ | ☑️ | ✅ | ✅ |
 | [habrahabr](https://habrahabr.ru/company/plarium/blog/307428/) | ✅ | ☑️ | ✅ | ✅ |
+| [bbc](http://www.bbc.com/news/world-asia-china-37081013) | ✅ | ✅ | ✅ | ✅ |
 
 
 ✅ – correct
